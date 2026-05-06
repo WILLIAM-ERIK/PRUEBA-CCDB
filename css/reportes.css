@@ -1,0 +1,127 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, Arial;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar{
+width:240px;
+background:linear-gradient(180deg,#003366,#001f4d);
+color:white;
+padding:25px 15px;
+position:fixed;
+top:0;
+left:0;
+height:100vh;
+box-shadow:5px 0 15px rgba(0,0,0,.08);
+z-index:1000;
+}
+
+.sidebar h2{
+    text-align:center;
+font-size:26px;
+margin-bottom:30px;
+letter-spacing:1px;
+font-weight:bold;
+}
+
+.sidebar a{
+    display:block;
+padding:14px 16px;
+margin:8px 0;
+text-decoration:none;
+color:white;
+border-radius:10px;
+font-size:15px;
+transition:all .3s ease;
+background:rgba(255,255,255,.04);
+}
+
+.sidebar a:hover{
+    background:#00a8ff;
+transform:translateX(5px);
+}
+
+/* ================= MAIN ================= */
+.main{
+    margin-left:250px;
+    padding:25px;
+    background:#f1f5f9;
+    min-height:100vh;
+}
+
+h1{
+    margin-bottom:20px;
+    color:#0f172a;
+}
+
+/* ================= KPI ================= */
+.kpi-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.kpi{
+    padding:20px;
+    border-radius:12px;
+    color:white;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.kpi h3{
+    font-size:14px;
+    opacity:0.9;
+}
+
+.kpi p{
+    font-size:26px;
+    font-weight:bold;
+    margin-top:8px;
+}
+
+/* COLORES KPI */
+.card-blue{background:#2563eb;}
+.card-green{background:#16a34a;}
+.card-red{background:#dc2626;}
+.card-dark{background:#111827;}
+
+/* ================= GRAFICOS ================= */
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.box{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+.box h2{
+    margin-bottom:15px;
+    font-size:16px;
+    color:#1e293b;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:900px){
+    .grid{
+        grid-template-columns:1fr;
+    }
+
+    .sidebar{
+        position:relative;
+        width:100%;
+        height:auto;
+    }
+
+    .main{
+        margin-left:0;
+    }
+}
